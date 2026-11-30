@@ -1,5 +1,4 @@
 Flask==2.2.5
 Werkzeug==2.2.3
-streamlit
-requests
-pycryptodome
+pycryptodome==3.18.0
+requests==2.31.0
